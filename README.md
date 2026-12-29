@@ -24,4 +24,4 @@ Python · Bash · Linux · Flask · SQLite · LangGraph · PyTorch · Splunk · 
 
 ### Contact
 
-📫 [aswathyg217@gmail.com](mailto:aswathyg217@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aswathyg217) · [Portfolio](https://aswathyg217.github.io/portfolio/)
+📫 [aswathygopinathapillai@gmail.com](mailto:aswathygopinathapillai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aswathyg217) · [Portfolio](https://aswathy-security-portfolio.vercel.app/)
